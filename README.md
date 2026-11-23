@@ -6,7 +6,7 @@
 
 **Build the thing that runs the thing.**
 
-The platform that lets enterprises run AI agents in production, secure, observable and EU-ready.
+The production-ready platform where teams run their agents and software factories, on Kubernetes they own, in any cloud or on-premises.
 
 <p>
   <a href="https://josemolero.me"><img src="https://img.shields.io/badge/Website-josemolero.me-07B1EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
@@ -20,13 +20,13 @@ The platform that lets enterprises run AI agents in production, secure, observab
 
 ## What I work on
 
-Most companies can build an AI agent. Few can run them safely at scale. I apply proven platform engineering to agents: golden paths, self-service and guardrails, so teams ship agents fast without losing control.
+Agents and software factories build the software. I build the platform they run on: one place where teams bring their own agents and run them in production, with sandboxes, gateways, identity, budgets, tracing and evals.
 
 | | |
 | --- | --- |
-| **Run** | Agent runtimes and tooling on AWS and Kubernetes |
-| **Govern** | Policies, guardrails, EU AI Act and DORA |
-| **Trust** | Evals, observability, context as a product |
+| **Run** | Runtime, sandboxes and gateways where any agent or software factory runs |
+| **Govern** | Identity, budgets and policies, on Kubernetes you own, in any cloud or on-premises |
+| **Trust** | Evals, tracing and evidence: a result counts only with proof |
 
 ## Background
 
