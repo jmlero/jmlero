@@ -52,5 +52,5 @@ Lead Engineer at [SQUER](https://www.squer.io) in Vienna · PhD in Computer Scie
 </p>
 
 <div align="center">
-  <sub><!-- START:REFRESH_DATE -->Data refreshed from public GitHub repositories on 2026-11-21.<!-- END:REFRESH_DATE --></sub>
+  <sub><!-- START:REFRESH_DATE -->Data refreshed from public GitHub repositories on 2026-11-23.<!-- END:REFRESH_DATE --></sub>
 </div>
