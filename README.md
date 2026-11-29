@@ -30,7 +30,7 @@ Agents and software factories build the software. I build the platform they run 
 
 ## Background
 
-Lead Engineer at [SQUER](https://www.squer.io) in Vienna · PhD in Computer Science · 17+ years in software and platform engineering · 6× AWS, 4× CNCF and Anthropic certified · Winner of the AI Platform Hackathon · Speaker at DSC DACH 2026
+Lead Engineer at [SQUER](https://www.squer.io) in Vienna · PhD in Computer Science · 17+ years in software and platform engineering · 6× AWS and 4× CNCF certified · Speaker at DSC DACH 2026
 
 ## Open source
 
