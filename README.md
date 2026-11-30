@@ -31,7 +31,7 @@ Everyone is building AI agents and software factories. Factories change every fe
 
 ## Background
 
-Lead Engineer at [SQUER](https://www.squer.io) in Vienna - PhD in Computer Science - nearly 20 years in software and platform engineering - 6x AWS and 4x CNCF certified - Speaker at DSC DACH 2026
+Lead Engineer at [SQUER](https://www.squer.io) in Vienna - PhD in Computer Science - nearly 20 years in software and platform engineering
 
 ## Open source
 
