@@ -33,19 +33,6 @@ Everyone is building AI agents and software factories. Factories change every fe
 
 Lead Engineer at [SQUER](https://www.squer.io) in Vienna - PhD in Computer Science - nearly 20 years in software and platform engineering
 
-## Open source
-
-<!-- START:REPO_TABLE -->
-| Repository | Description |
-| --- | --- |
-| [`the-platform`](https://github.com/jmlero/the-platform) | An autonomous software factory on Kubernetes you control: agents turn tasks into tested code, in sandboxes, with human checkpoints. |
-| [`agent-suitup`](https://github.com/jmlero/agent-suitup) | A curated catalog of instructions, skills, and workflows for coding agents. |
-| [`context-lens`](https://github.com/jmlero/context-lens) | Local dashboard to explore context growth and token usage in Claude Code, Codex and Grok sessions. |
-| [`app-meerkat-cli`](https://github.com/jmlero/app-meerkat-cli) | Terminal client for the Meerkat shopping assistant: receipts, prices and insights, JSON-first for automation. |
-| [`ptncli`](https://github.com/jmlero/ptncli) | ptncli |
-| [`claude-toolkit`](https://github.com/jmlero/claude-toolkit) | My personal Claude Code plugin marketplace + curated list of third-party skills |
-<!-- END:REPO_TABLE -->
-
 ## Stack
 
 <p align="center">
