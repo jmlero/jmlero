@@ -8,6 +8,8 @@
 
 Agents and software factories build the software. I build the platform they run on: production-ready, on Kubernetes you own, in any cloud or on-premises.
 
+<sub>Lead Engineer at [SQUER](https://www.squer.io) in Vienna - PhD in Computer Science - nearly 20 years in software and platform engineering</sub>
+
 <p>
   <a href="https://josemolero.me"><img src="https://img.shields.io/badge/Website-josemolero.me-07B1EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://josemolero.me/playbook/"><img src="https://img.shields.io/badge/Playbook-Agent%20Platform-07B1EB?style=flat-square&logo=kubernetes&logoColor=white" alt="Playbook" /></a>
@@ -28,10 +30,6 @@ Everyone is building AI agents and software factories. Factories change every fe
 | **Run** | Runtime, sandboxes and gateways where any agent or software factory runs |
 | **Govern** | Identity, budgets and policies, on Kubernetes you own, in any cloud or on-premises |
 | **Trust** | Evals, tracing and evidence: a result counts only with proof |
-
-## Background
-
-Lead Engineer at [SQUER](https://www.squer.io) in Vienna - PhD in Computer Science - nearly 20 years in software and platform engineering
 
 ## Stack
 
