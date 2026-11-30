@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="474" viewBox="0 0 920 474" role="img" aria-labelledby="stack-title stack-desc">
+  <title id="stack-title">The Agent Platform - 3-Layer Architecture</title>
+  <desc id="stack-desc">Top layer: swappable agents and software factories (Claude Code, Codex, Custom A2A, Any Factory). Center Platform Core: 01 Run (kagent, gVisor, agentgateway), 02 Govern (Control API, Egress proxy, Kyverno + Calico), 03 Trust (OpenTelemetry, Checks and evals, Decisions). Bottom foundation: Kubernetes You Own (Any Cloud, On-Premises, GitOps, No Vendor Lock-In).</desc>
+  <defs>
+    <linearGradient id="stack-bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <radialGradient id="core-glow-dark" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#07b1eb" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#07b1eb" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="stack-grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.55" />
+    </pattern>
+    <pattern id="bedrock-grid-dark" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#1e293b" stroke-width="0.8" opacity="0.6" />
+    </pattern>
+    <clipPath id="stack-clip-dark">
+      <rect x="1" y="1" width="918" height="472" rx="16" />
+    </clipPath>
+    <clipPath id="bedrock-clip-dark">
+      <rect x="24" y="348" width="872" height="86" rx="12" />
+    </clipPath>
+    <clipPath id="col-clip-dark-01">
+      <rect x="40" y="184" width="270" height="134" rx="10" />
+    </clipPath>
+    <clipPath id="col-clip-dark-02">
+      <rect x="325" y="184" width="270" height="134" rx="10" />
+    </clipPath>
+    <clipPath id="col-clip-dark-03">
+      <rect x="610" y="184" width="270" height="134" rx="10" />
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes pulseLed {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    @keyframes flowDown {
+      to { stroke-dashoffset: -14; }
+    }
+    .led-pulse { animation: pulseLed 2.6s ease-in-out infinite; }
+    .flow-down { animation: flowDown 1.2s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .led-pulse, .flow-down { animation: none; }
+    }
+  </style>
+
+  <!-- Outer Architectural Frame -->
+  <rect x="1" y="1" width="918" height="472" rx="16" fill="url(#stack-bg-dark)" stroke="#1e293b" stroke-width="1.25" />
+  <g clip-path="url(#stack-clip-dark)">
+    <rect x="1" y="1" width="918" height="472" fill="url(#stack-grid-dark)" />
+    <ellipse cx="460" cy="240" rx="430" ry="130" fill="url(#core-glow-dark)" />
+  </g>
+
+  <!-- Subtle corner registration ticks -->
+  <g stroke="#334155" stroke-width="1" stroke-linecap="round" opacity="0.65">
+    <path d="M 12 16 H 18 M 15 13 V 19" />
+    <path d="M 902 16 H 908 M 905 13 V 19" />
+    <path d="M 12 458 H 18 M 15 455 V 461" />
+    <path d="M 902 458 H 908 M 905 455 V 461" />
+  </g>
+
+  <!-- TIER 1: Swappable Agents & Software Factories -->
+  <g>
+    <rect x="24" y="18" width="872" height="84" rx="12" fill="#0f182b" stroke="#334155" stroke-width="1.35" stroke-dasharray="6 4" />
+    <text x="40" y="41" class="mono" font-size="11" font-weight="600" letter-spacing="1.2" fill="#94a3b8">YOUR AGENTS &amp; SOFTWARE FACTORIES</text>
+    <rect x="692" y="26" width="188" height="21" rx="10.5" fill="#16223d" stroke="#2b3d61" stroke-width="1" />
+    <text x="786" y="40" text-anchor="middle" class="mono" font-size="10" font-weight="600" letter-spacing="0.9" fill="#94a3b8">CHANGES EVERY FEW MONTHS</text>
+    <rect x="40" y="56" width="201" height="33" rx="8" fill="#16223d" stroke="#2b3d61" stroke-width="1" />
+    <rect x="48" y="65" width="3" height="15" rx="1.5" fill="#38bdf8" opacity="0.75" />
+    <text x="140.5" y="77" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#e2e8f0">Claude Code</text>
+    <rect x="253" y="56" width="201" height="33" rx="8" fill="#16223d" stroke="#2b3d61" stroke-width="1" />
+    <rect x="261" y="65" width="3" height="15" rx="1.5" fill="#38bdf8" opacity="0.75" />
+    <text x="353.5" y="77" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#e2e8f0">Codex</text>
+    <rect x="466" y="56" width="201" height="33" rx="8" fill="#16223d" stroke="#2b3d61" stroke-width="1" />
+    <rect x="474" y="65" width="3" height="15" rx="1.5" fill="#38bdf8" opacity="0.75" />
+    <text x="566.5" y="77" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#e2e8f0">Custom A2A</text>
+    <rect x="679" y="56" width="201" height="33" rx="8" fill="#16223d" stroke="#2b3d61" stroke-width="1" />
+    <rect x="687" y="65" width="3" height="15" rx="1.5" fill="#38bdf8" opacity="0.75" />
+    <text x="779.5" y="77" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#e2e8f0">Any Factory</text>
+  </g>
+
+  <!-- CONNECTOR: Swappable Top -> Platform Core (y=102..148) -->
+  <g>
+    <line x1="460" y1="102" x2="460" y2="114" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3 3" class="flow-down" />
+    <rect x="358" y="114" width="204" height="20" rx="10" fill="#111a2e" stroke="rgba(56, 189, 248, 0.45)" stroke-width="1" />
+    <text x="460" y="127.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.4" fill="#38bdf8">Bring any agent or factory</text>
+    <line x1="460" y1="134" x2="460" y2="142" stroke="#38bdf8" stroke-width="1.6" />
+    <polygon points="455.5,140 464.5,140 460,146" fill="#38bdf8" />
+  </g>
+
+  <!-- TIER 2: The Agent Platform Core (y=148..334) -->
+  <g>
+    <!-- Soft cyan border halo -->
+    <rect x="24" y="148" width="872" height="186" rx="12" fill="none" stroke="#38bdf8" stroke-width="5" opacity="0.14" />
+    <rect x="24" y="148" width="872" height="186" rx="12" fill="#0e172c" stroke="#38bdf8" stroke-width="1.6" />
+
+    <!-- Tier 2 Header -->
+    <circle cx="45" cy="168" r="5" fill="#38bdf8" opacity="0.22" class="led-pulse" />
+    <circle cx="45" cy="168" r="2.6" fill="#38bdf8" class="led-pulse" />
+    <text x="58" y="172" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="#38bdf8">THE AGENT PLATFORM</text>
+    <rect x="640" y="157" width="240" height="21" rx="10.5" fill="rgba(56, 189, 248, 0.14)" />
+    <text x="760" y="171" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#38bdf8">One governed platform for every team</text>
+
+    <!-- Column 01 - RUN -->
+    <rect x="40" y="184" width="270" height="134" rx="10" fill="#131f38" stroke="#23314d" stroke-width="1" />
+    <g clip-path="url(#col-clip-dark-01)">
+      <rect x="40" y="184" width="270" height="3.5" fill="#38bdf8" />
+    </g>
+    <rect x="40" y="184" width="270" height="134" rx="10" fill="none" stroke="#23314d" stroke-width="1" />
+    <text x="54" y="207" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.1" fill="#38bdf8">01 - RUN</text>
+    <circle cx="294" cy="203" r="3" fill="#38bdf8" />
+    <line x1="54" y1="217" x2="296" y2="217" stroke="#1e2c48" stroke-width="1" />
+    <rect x="54" y="236" width="7" height="2" rx="1" fill="#38bdf8" opacity="0.9" />
+    <text x="67" y="241" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">kagent</text>
+    <text x="296" y="241" text-anchor="end" class="sans" font-size="11.5" font-weight="400" fill="#94a3b8">agent runtime</text>
+    <line x1="54" y1="253" x2="296" y2="253" stroke="#1e2c48" stroke-width="0.75" opacity="0.65" />
+    <rect x="54" y="266" width="7" height="2" rx="1" fill="#38bdf8" opacity="0.9" />
+    <text x="67" y="271" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">gVisor</text>
+    <text x="296" y="271" text-anchor="end" class="sans" font-size="11.5" font-weight="400" fill="#94a3b8">hard sandboxes</text>
+    <line x1="54" y1="283" x2="296" y2="283" stroke="#1e2c48" stroke-width="0.75" opacity="0.65" />
+    <rect x="54" y="296" width="7" height="2" rx="1" fill="#38bdf8" opacity="0.9" />
+    <text x="67" y="301" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">agentgateway</text>
+    <text x="296" y="301" text-anchor="end" class="sans" font-size="11.5" font-weight="400" fill="#94a3b8">models &amp; MCP</text>
+    <!-- Column 02 - GOVERN -->
+    <rect x="325" y="184" width="270" height="134" rx="10" fill="#131f38" stroke="#23314d" stroke-width="1" />
+    <g clip-path="url(#col-clip-dark-02)">
+      <rect x="325" y="184" width="270" height="3.5" fill="#818cf8" />
+    </g>
+    <rect x="325" y="184" width="270" height="134" rx="10" fill="none" stroke="#23314d" stroke-width="1" />
+    <text x="339" y="207" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.1" fill="#a5b4fc">02 - GOVERN</text>
+    <circle cx="579" cy="203" r="3" fill="#818cf8" />
+    <line x1="339" y1="217" x2="581" y2="217" stroke="#1e2c48" stroke-width="1" />
+    <rect x="339" y="236" width="7" height="2" rx="1" fill="#818cf8" opacity="0.9" />
+    <text x="352" y="241" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">Control API</text>
+    <text x="581" y="241" text-anchor="end" class="sans" font-size="11.5" font-weight="400" fill="#94a3b8">budgets &amp; leases</text>
+    <line x1="339" y1="253" x2="581" y2="253" stroke="#1e2c48" stroke-width="0.75" opacity="0.65" />
+    <rect x="339" y="266" width="7" height="2" rx="1" fill="#818cf8" opacity="0.9" />
+    <text x="352" y="271" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">Egress proxy</text>
+    <text x="581" y="271" text-anchor="end" class="sans" font-size="11.5" font-weight="400" fill="#94a3b8">zero raw keys</text>
+    <line x1="339" y1="283" x2="581" y2="283" stroke="#1e2c48" stroke-width="0.75" opacity="0.65" />
+    <rect x="339" y="296" width="7" height="2" rx="1" fill="#818cf8" opacity="0.9" />
+    <text x="352" y="301" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">Kyverno + Calico</text>
+    <text x="581" y="301" text-anchor="end" class="sans" font-size="11.5" font-weight="400" fill="#94a3b8">policy &amp; net</text>
+    <!-- Column 03 - TRUST -->
+    <rect x="610" y="184" width="270" height="134" rx="10" fill="#131f38" stroke="#23314d" stroke-width="1" />
+    <g clip-path="url(#col-clip-dark-03)">
+      <rect x="610" y="184" width="270" height="3.5" fill="#2dd4bf" />
+    </g>
+    <rect x="610" y="184" width="270" height="134" rx="10" fill="none" stroke="#23314d" stroke-width="1" />
+    <text x="624" y="207" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.1" fill="#5eead4">03 - TRUST</text>
+    <circle cx="864" cy="203" r="3" fill="#2dd4bf" />
+    <line x1="624" y1="217" x2="866" y2="217" stroke="#1e2c48" stroke-width="1" />
+    <rect x="624" y="236" width="7" height="2" rx="1" fill="#2dd4bf" opacity="0.9" />
+    <text x="637" y="241" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">OpenTelemetry</text>
+    <text x="866" y="241" text-anchor="end" class="sans" font-size="11.5" font-weight="400" fill="#94a3b8">full traces</text>
+    <line x1="624" y1="253" x2="866" y2="253" stroke="#1e2c48" stroke-width="0.75" opacity="0.65" />
+    <rect x="624" y="266" width="7" height="2" rx="1" fill="#2dd4bf" opacity="0.9" />
+    <text x="637" y="271" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">Checks &amp; evals</text>
+    <text x="866" y="271" text-anchor="end" class="sans" font-size="11.5" font-weight="400" fill="#94a3b8">proof first</text>
+    <line x1="624" y1="283" x2="866" y2="283" stroke="#1e2c48" stroke-width="0.75" opacity="0.65" />
+    <rect x="624" y="296" width="7" height="2" rx="1" fill="#2dd4bf" opacity="0.9" />
+    <text x="637" y="301" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">Decisions</text>
+    <text x="866" y="301" text-anchor="end" class="sans" font-size="11.5" font-weight="400" fill="#94a3b8">human gates</text>
+  </g>
+
+  <!-- ANCHOR STRUTS: Platform Core -> Kubernetes Bedrock (y=334..348) -->
+  <g stroke="#334155" stroke-width="1.4" opacity="0.75">
+    <line x1="175" y1="334" x2="175" y2="348" />
+    <line x1="460" y1="334" x2="460" y2="348" />
+    <line x1="745" y1="334" x2="745" y2="348" />
+    <circle cx="175" cy="348" r="2.4" fill="#38bdf8" stroke="none" />
+    <circle cx="460" cy="348" r="2.4" fill="#818cf8" stroke="none" />
+    <circle cx="745" cy="348" r="2.4" fill="#2dd4bf" stroke="none" />
+  </g>
+
+  <!-- TIER 3: Solid Bedrock Foundation (y=348..434) -->
+  <g>
+    <rect x="24" y="348" width="872" height="86" rx="12" fill="#090f1d" stroke="#334155" stroke-width="1.35" />
+    <g clip-path="url(#bedrock-clip-dark)">
+      <rect x="24" y="348" width="872" height="86" fill="url(#bedrock-grid-dark)" />
+    </g>
+    <text x="40" y="372" class="mono" font-size="11" font-weight="700" letter-spacing="1.2" fill="#f1f5f9">KUBERNETES YOU OWN</text>
+    <rect x="802" y="357" width="78" height="21" rx="10.5" fill="#13223b" stroke="#2c466e" stroke-width="1" />
+    <text x="841" y="371" text-anchor="middle" class="mono" font-size="10" font-weight="700" letter-spacing="1" fill="#38bdf8">REMAINS</text>
+    <rect x="40" y="386" width="201" height="33" rx="8" fill="#111a2e" stroke="#293856" stroke-width="1" />
+    <text x="140.5" y="407" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">Any Cloud</text>
+    <rect x="253" y="386" width="201" height="33" rx="8" fill="#111a2e" stroke="#293856" stroke-width="1" />
+    <text x="353.5" y="407" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">On-Premises</text>
+    <rect x="466" y="386" width="201" height="33" rx="8" fill="#111a2e" stroke="#293856" stroke-width="1" />
+    <text x="566.5" y="407" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">GitOps</text>
+    <rect x="679" y="386" width="201" height="33" rx="8" fill="#111a2e" stroke="#293856" stroke-width="1" />
+    <text x="779.5" y="407" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">No Vendor Lock-In</text>
+  </g>
+
+  <!-- Footer callout -->
+  <text x="460" y="458" text-anchor="middle" class="mono" font-size="11" font-weight="500" fill="#64748b">Interactive walkthrough &amp; zero-raw-keys simulator -&gt; <tspan font-weight="700" fill="#38bdf8">josemolero.me/playbook</tspan></text>
+</svg>
