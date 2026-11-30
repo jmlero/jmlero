@@ -6,10 +6,11 @@
 
 **Build the thing that runs the thing.**
 
-The production-ready platform where teams run their agents and software factories, on Kubernetes they own, in any cloud or on-premises.
+Agents and software factories build the software. I build the platform they run on: production-ready, on Kubernetes you own, in any cloud or on-premises.
 
 <p>
   <a href="https://josemolero.me"><img src="https://img.shields.io/badge/Website-josemolero.me-07B1EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://josemolero.me/playbook/"><img src="https://img.shields.io/badge/Playbook-Agent%20Platform-07B1EB?style=flat-square&logo=kubernetes&logoColor=white" alt="Playbook" /></a>
   <a href="https://www.linkedin.com/in/jmolero/"><img src="https://img.shields.io/badge/LinkedIn-jmolero-0F172A?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://josemolero.substack.com/"><img src="https://img.shields.io/badge/Substack-Filter%20the%20noise-0F172A?style=flat-square&logo=substack&logoColor=white" alt="Substack" /></a>
   <a href="https://sessionize.com/jmlero/"><img src="https://img.shields.io/badge/Talks-Sessionize-0F172A?style=flat-square&logo=microphone&logoColor=white" alt="Sessionize" /></a>
@@ -20,7 +21,7 @@ The production-ready platform where teams run their agents and software factorie
 
 ## What I work on
 
-Agents and software factories build the software. I build the platform they run on: one place where teams bring their own agents and run them in production, with sandboxes, gateways, identity, budgets, tracing and evals.
+Everyone is building AI agents and software factories. Factories change every few months. The platform underneath remains: one place where teams bring any agent or factory and run it safely in production, with sandboxes, gateways, identity, budgets, tracing and evals.
 
 | | |
 | --- | --- |
@@ -30,7 +31,7 @@ Agents and software factories build the software. I build the platform they run 
 
 ## Background
 
-Lead Engineer at [SQUER](https://www.squer.io) in Vienna · PhD in Computer Science · 17+ years in software and platform engineering · 6× AWS and 4× CNCF certified · Speaker at DSC DACH 2026
+Lead Engineer at [SQUER](https://www.squer.io) in Vienna - PhD in Computer Science - nearly 20 years in software and platform engineering - 6x AWS and 4x CNCF certified - Speaker at DSC DACH 2026
 
 ## Open source
 
