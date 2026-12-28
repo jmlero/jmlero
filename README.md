@@ -12,7 +12,7 @@
   <a href="https://www.linkedin.com/in/jmolero/"><img src="https://img.shields.io/badge/LinkedIn-jmolero-0F172A?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://josemolero.substack.com/"><img src="https://img.shields.io/badge/Substack-Filter%20the%20noise-0F172A?style=flat-square&logo=substack&logoColor=white" alt="Substack" /></a>
   <a href="https://sessionize.com/jmlero/"><img src="https://img.shields.io/badge/Talks-Sessionize-0F172A?style=flat-square&logo=microphone&logoColor=white" alt="Talks" /></a>
-  <a href="https://github.com/jmlero?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-15-0F172A?style=flat-square&logo=github&logoColor=white" alt="Public Repos" /></a>
+  <a href="https://github.com/jmlero?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-17-0F172A?style=flat-square&logo=github&logoColor=white" alt="Public Repos" /></a>
 </p>
 
 <br />
@@ -37,6 +37,6 @@
 
 <br /><br />
 
-<sub><!-- START:REFRESH_DATE -->Data refreshed from public GitHub repositories on 2026-12-21.<!-- END:REFRESH_DATE --></sub>
+<sub><!-- START:REFRESH_DATE -->Data refreshed from public GitHub repositories on 2026-12-28.<!-- END:REFRESH_DATE --></sub>
 
 </div>
